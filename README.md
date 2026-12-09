@@ -112,6 +112,17 @@ Future Software & Data Engineer | Networks & Telecom Background
 
 ## 📂 Featured Projects
 
+### 📈 [DW_COSMETICS — Data Warehouse & Sales Forecasting](https://github.com/imenferchichi/data-warehouse-prediction-ventes)
+<details>
+<summary><b>BI & Machine Learning project on the sales and supply chain of a cosmetics company</b></summary>
+
+- Built a SQL Server data warehouse (DW_COSMETICS) from raw supply chain data (products, raw materials, inventory, production, 2022–2024 orders)
+- Designed a Power BI report for sales & supply chain analysis
+- Machine Learning: monthly sales forecasting, regression, store segmentation (clustering) and anomaly detection
+- Interactive Streamlit dashboard reading the ML results from SQL Server
+- Technologies: SQL Server, Power BI, Python, scikit-learn, statsmodels, Streamlit, Plotly
+</details>
+
 ### 🗄️ Centralized Log Management System
 <details>
 <summary><b>End-to-end log pipeline built during my PFE internship at SagemCom</b></summary>
